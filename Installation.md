@@ -3,7 +3,8 @@
 # Installation on Windows
 
 Open my math solver repo.
-[![Math Solver](https://github.com/nk-world/MathSolver/blob/main/Pictures/button.png)](https://github.com/nk-world/MathSolver)]
+
+[![Math Solver](https://github.com/nk-world/MathSolver/blob/main/Pictures/button.png)](https://github.com/nk-world/MathSolver)
 
 ![Pic](https://github.com/nk-world/MathSolver/blob/main/Pictures/show.jpg)
 
