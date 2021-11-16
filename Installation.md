@@ -33,7 +33,7 @@ Note: error something like this might also open.
 
 
 ![Pic](https://github.com/nk-world/MathSolver/blob/main/Pictures/smodeError.jpg)
-<br>If you get such error, you cannot install this app and should wait for some weeks until this App supports S Mode. See more here.
+<br>If you get such error, you cannot install this app and should wait for some weeks until this App supports S Mode.
 
 If Command Prompt (C:\Windows\System32\cmd.exe) Opened, now type this command:
 ```
